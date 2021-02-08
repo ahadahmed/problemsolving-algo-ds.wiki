@@ -1,7 +1,6 @@
 
-  Write a function that takes in a string made up of brackets ( (,
-  [, {, ), ], and
-  } ) and other optional characters. The function should return a
+  Write a function that takes in a string made up of brackets  `(,[, {, ), ],} )`
+  and other optional characters. The function should return a
   boolean representing whether the string is balanced with regards to brackets.
 
 
@@ -10,7 +9,7 @@
   unmatched. Note that an opening bracket can't match a corresponding closing
   bracket that comes before it, and similarly, a closing bracket can't match a
   corresponding opening bracket that comes after it. Also, brackets can't
-  overlap each other as in "[(])"
+  overlap each other as in `"[(])"`
 
 ### Sample Input
 `String = "([])(){}(())()()"`
