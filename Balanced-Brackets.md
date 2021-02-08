@@ -19,6 +19,6 @@
 <pre>true <span class="CodeEditor-promptComment">// it's balanced</span></pre>
 
 <h3>Solution</h3>
-[test](../blob/master/src/test/java/com/maico/stack/BalancedBracketsTest.java)
+[Balanced Brackets](https://github.com/ahadahmed/problemsolving-algo-ds/blob/master/src/main/java/com/maico/stack/BalancedBrackets.java)
 <h3>Test Cases</h3>
 [BalancedBracketsTest] (https://github.com/ahadahmed/problemsolving-algo-ds/blob/master/src/test/java/com/maico/stack/BalancedBracketsTest.java)
