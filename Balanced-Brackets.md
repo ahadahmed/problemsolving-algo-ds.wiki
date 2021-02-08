@@ -1,8 +1,8 @@
 
 <p>
-  Write a function that takes in a string made up of brackets (<span>(</span>,
-  <span>[</span>, <span>{</span>, <span>)</span>, <span>]</span>, and
-  <span>}</span>) and other optional characters. The function should return a
+  Write a function that takes in a string made up of brackets ( (,
+  [, {, ), ], and
+  } ) and other optional characters. The function should return a
   boolean representing whether the string is balanced with regards to brackets.
 </p>
 
