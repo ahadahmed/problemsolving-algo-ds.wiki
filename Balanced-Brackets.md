@@ -12,9 +12,11 @@
   corresponding opening bracket that comes after it. Also, brackets can't
   overlap each other as in "[(])"
 
-<h3>Sample Input</h3>
-<pre>String = "([])(){}(())()()"
-</pre>
-<h3>Sample Output</h3>
-<pre>true <span class="CodeEditor-promptComment">// it's balanced</span></pre>
+### Sample Input
+`String = "([])(){}(())()()"`
+### Sample Output
+`true// it's balanced`
 
+[Solution](../../blob/master/src/main/java/com/maico/stack/BalancedBracketsTest.java)
+## Test cases
+[Test Cases](../../blob/master/src/test/java/com/maico/stack/BalancedBracketsTest.java)
