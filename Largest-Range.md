@@ -17,7 +17,7 @@ which is a range of length `5`. Note that numbers don't need to be sorted or adj
 `array = {0, 7}`
 
 ### Solution
-[LargestRange.java](../../blob/master/src/test/java/com/maico/arrays/LargestRangeTest.java../../blob/master/src/main/java/com/maico/arrays/LargestRange.java)
+[LargestRange.java](../blob/master/src/main/java/com/maico/arrays/LargestRangeTest.java../../blob/master/src/main/java/com/maico/arrays/LargestRange.java)
 
 ### Test Cases
-[Test File](../../blob/master/src/test/java/com/maico/arrays/LargestRangeTest.java)
+[Test File](../blob/master/src/test/java/com/maico/arrays/LargestRangeTest.java)
