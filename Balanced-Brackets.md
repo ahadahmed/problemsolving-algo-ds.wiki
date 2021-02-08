@@ -21,3 +21,8 @@
 </pre>
 <h3>Sample Output</h3>
 <pre>true <span class="CodeEditor-promptComment">// it's balanced</span></pre>
+
+<h3>Solution</h3>
+[test](https://github.com/ahadahmed/problemsolving-algo-ds/blob/master/src/test/java/com/maico/stack/BalancedBracketsTest.java)
+<h3>Test Cases</h3>
+[BalancedBracketsTest] (https://github.com/ahadahmed/problemsolving-algo-ds/blob/master/src/test/java/com/maico/stack/BalancedBracketsTest.java)
