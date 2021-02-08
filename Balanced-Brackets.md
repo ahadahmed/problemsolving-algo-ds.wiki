@@ -17,6 +17,6 @@
 ### Sample Output
 `true// it's balanced`
 
-[Solution](../blob/master/src/main/java/com/maico/stack/BalancedBracketsTest.java)
+[Solution](../blob/master/src/main/java/com/maico/stack/BalancedBrackets.java)
 ## Test cases
 [Test Cases](../../blob/master/src/test/java/com/maico/stack/BalancedBracketsTest.java)
